@@ -1,0 +1,14 @@
+/Users/apple/Downloads/Test/bin/Debug/net10.0/Test
+/Users/apple/Downloads/Test/bin/Debug/net10.0/Test.deps.json
+/Users/apple/Downloads/Test/bin/Debug/net10.0/Test.runtimeconfig.json
+/Users/apple/Downloads/Test/bin/Debug/net10.0/Test.dll
+/Users/apple/Downloads/Test/bin/Debug/net10.0/Test.pdb
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.AssemblyInfoInputs.cache
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.AssemblyInfo.cs
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.csproj.CoreCompileInputs.cache
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.dll
+/Users/apple/Downloads/Test/obj/Debug/net10.0/refint/Test.dll
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.pdb
+/Users/apple/Downloads/Test/obj/Debug/net10.0/Test.genruntimeconfig.cache
+/Users/apple/Downloads/Test/obj/Debug/net10.0/ref/Test.dll
